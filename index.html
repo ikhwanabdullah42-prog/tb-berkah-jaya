@@ -284,17 +284,17 @@
                 </button>
             </div>
 
-            <form id="loginForm" class="p-6 space-y-4">
+            <form id="loginForm" autocomplete="off" class="p-6 space-y-4">
                 <div>
-                    <label class="block text-xs font-bold text-slate-700 uppercase mb-1">Username</label>
-                    <input type="text" id="loginUsername" required placeholder="admin" class="w-full border border-slate-300 rounded-xl px-3.5 py-2 text-sm focus:ring-2 focus:ring-amber-500 focus:outline-none">
+                    <label for="loginUsername" class="block text-xs font-bold text-slate-700 uppercase mb-1">User</label>
+                    <input type="text" id="loginUsername" name="user" required autocomplete="off" placeholder="" class="w-full border border-slate-300 rounded-xl px-3.5 py-2 text-sm focus:ring-2 focus:ring-amber-500 focus:outline-none">
                 </div>
                 <div>
-                    <label class="block text-xs font-bold text-slate-700 uppercase mb-1">Password</label>
-                    <input type="password" id="loginPassword" required placeholder="••••••••" class="w-full border border-slate-300 rounded-xl px-3.5 py-2 text-sm focus:ring-2 focus:ring-amber-500 focus:outline-none">
+                    <label for="loginPassword" class="block text-xs font-bold text-slate-700 uppercase mb-1">Password</label>
+                    <input type="password" id="loginPassword" name="password" required autocomplete="new-password" placeholder="" class="w-full border border-slate-300 rounded-xl px-3.5 py-2 text-sm focus:ring-2 focus:ring-amber-500 focus:outline-none">
                 </div>
                 <p id="loginError" class="hidden text-xs text-rose-600 font-semibold bg-rose-50 p-2.5 rounded-lg border border-rose-200">
-                    Username atau password salah!
+                    User atau password salah!
                 </p>
                 <button type="submit" class="w-full bg-amber-600 hover:bg-amber-700 text-white font-bold py-2.5 rounded-xl text-sm shadow-sm transition">
                     Masuk Mode Admin
